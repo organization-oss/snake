@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Add score, end state, and restart",
+  "context": "Arcade runs end when no moves remain and chase the highest score.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add scoring, game-over, and restart to Snake.",
+    "expected_outcome": "A run ends cleanly and shows the final score.",
+    "acceptance_criteria": [
+      "Score changes follow rule events",
+      "Game-over and restart work",
+      "Local best score stays session-only"
+    ]
+  },
+  "attempts": []
+}

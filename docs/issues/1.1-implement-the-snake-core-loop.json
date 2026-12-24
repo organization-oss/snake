@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Implement the Snake core loop",
+  "context": "The engine needs deterministic tick, collision, and scoring state.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement Snake core state and rules.",
+    "expected_outcome": "A deterministic game loop updates state and score.",
+    "acceptance_criteria": [
+      "Core loop and collision rules have tests",
+      "Seeded generation is deterministic",
+      "No runtime network call is added"
+    ]
+  },
+  "attempts": []
+}
